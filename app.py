@@ -22,8 +22,10 @@ if not os.path.exists("isl_bilstm_model.keras") or not os.path.exists("label_enc
 POSE_MODEL = "pose_landmarker_lite.task"
 HAND_MODEL = "hand_landmarker.task"
 
-POSE_URL = "https://googleapis.com"
-HAND_URL = "https://googleapis.com"
+BASE = "https://googleapis.com" + "/mediapipe-models/"
+POSE_URL = BASE + "pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task"
+HAND_URL = BASE + "hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task"
+
 
 if not os.path.exists(POSE_MODEL):
     with st.spinner("Downloading MediaPipe Pose Landmarker..."):
