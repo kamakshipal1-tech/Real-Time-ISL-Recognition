@@ -67,7 +67,7 @@ Quickstart
 1. Clone the Repository
 
 bash
-git clone https://github.com<kamakshipal1-tech>/Real-Time-ISL-Recognition.git
+git clone https://github.com cd Real-Time-ISL-Recognition
 cd Real-Time-ISL-Recognition
 Use code with caution.
 
