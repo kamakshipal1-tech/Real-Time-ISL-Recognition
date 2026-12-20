@@ -54,7 +54,7 @@ Random Forest (Baseline)
 Benchmark ResultsExport to Sheets
 
 Training Curves & Confusion Matrix
-![alt text](file:///c%3A/Users/Kamakshi%20Pal/Downloads/benchmark_results.png)
+<img width="2800" height="1000" alt="benchmark_results" src="https://github.com/user-attachments/assets/78e97063-6f48-4c68-abd6-3071c7363697" />
 
 Project Structure
 
