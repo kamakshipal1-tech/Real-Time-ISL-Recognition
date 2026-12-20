@@ -2,6 +2,7 @@ Real-Time Indian Sign Language (ISL) Word Recognition
 
 An end-to-end dynamic Indian Sign Language (ISL) word-recognition pipeline built with MediaPipe Holistic, a regularized 1D-CNN + BiLSTM sequence classifier, and an interactive Streamlit web application supporting both real-time webcam inference and video file uploads.
 
+App Link: https://real-time-isl-recognition-cruzh23bjlevuxwofolrer.streamlit.app/
 Problem Statement & Approach
 
 Static sign language classifiers (such as alphabet-only datasets) fail to capture temporal motion, while raw frame-based CNNs are computationally heavy and sensitive to background lighting and camera distance.
